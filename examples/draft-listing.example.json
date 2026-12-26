@@ -1,0 +1,35 @@
+{
+  "shop": "demo-us-shop",
+  "site": "US",
+  "listing_type": "multi",
+  "title": "Collapsible Dog Water Bottle 350ml Portable Pet Drinking Dispenser for Outdoor Walking",
+  "category_path": ["Pet Supplies", "Dog Supplies", "Dog Travel & Outdoor", "Dog Water Bottles"],
+  "category_is_leaf": true,
+  "brand": "NONE",
+  "brand_authorized": false,
+  "attributes": {"required": 9, "filled": 9},
+  "images": [
+    {"width": 800, "height": 800, "size_mb": 0.6, "is_main": true, "white_background": true, "product_ratio": 0.72},
+    {"width": 800, "height": 800, "size_mb": 0.7, "is_main": false},
+    {"width": 800, "height": 800, "size_mb": 0.7, "is_main": false},
+    {"width": 800, "height": 800, "size_mb": 0.6, "is_main": false},
+    {"width": 800, "height": 800, "size_mb": 0.6, "is_main": false}
+  ],
+  "video": {"duration_s": 32, "size_mb": 4.8, "aspect_ratio": "1:1"},
+  "variants": [
+    {"name": "Color", "values": ["Blue", "Pink"]},
+    {"name": "Capacity", "values": ["350ml"]}
+  ],
+  "skus": [
+    {"sku": "DogBottle-350ml-Blue", "price_local": 17.99, "stock": 600},
+    {"sku": "DogBottle-350ml-Pink", "price_local": 17.99, "stock": 600}
+  ],
+  "description": {
+    "text": "Collapsible Dog Water Bottle makes outdoor walks easy — one hand to open, no water wasted. Food-grade silicone body, 350ml capacity, leak-proof lock, and a built-in drinking trough. Package includes: 1 x water bottle, 1 x carrying strap, 1 x user guide.",
+    "image_count": 6
+  },
+  "package_weight_kg": 0.215,
+  "package_dims_cm": [25, 9, 9],
+  "cod": false,
+  "compliance": {"battery_declared": "no"}
+}

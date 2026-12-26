@@ -1,0 +1,94 @@
+{
+  "updated": "2026-12-26",
+  "note": "TikTok Shop 各市场费率预设（用于 scripts/pricing.py）。费率按市场+类目变化，这里取公开口径的默认值/上限，只作估算；上架前以卖家中心对应店铺、对应类目的实时费率为准，可用 --commission / --transaction 覆盖。",
+  "sources": [
+    "https://seller.tiktokglobalshop.com/university/new-policies?default_language=zh-CN&identity=1&knowledge_id=6837842991449857&module_id=latest_policies&shop_region=us",
+    "https://cj.sina.com.cn/articles/view/2650591473/9dfcd0f100102q42e?froms=ttmp",
+    "https://sellerfee.app/zh/tiktok-shop/",
+    "https://tokconnect.com/guides/tiktok-shop-fees/"
+  ],
+  "markets": {
+    "US": {
+      "name": "美国",
+      "currency": "USD",
+      "commission_rate": 0.06,
+      "commission_note": "多数类目 6%；精品珠宝 / 二手 5%；有传 2026-08 起涨至 8%，官方费率页仍为 6%，以卖家中心为准",
+      "transaction_rate": 0.0,
+      "transaction_note": "费率页未单列交易手续费",
+      "currency_hint": 1
+    },
+    "UK": {
+      "name": "英国",
+      "currency": "GBP",
+      "commission_rate": 0.09,
+      "commission_note": "多数类目 9%；部分电子、美妆 5%",
+      "transaction_rate": 0.0,
+      "transaction_note": "含在 9% 内",
+      "currency_hint": 1
+    },
+    "EU": {
+      "name": "欧盟",
+      "currency": "EUR",
+      "commission_rate": 0.09,
+      "commission_note": "多数类目 9%；部分电子、美妆仪器、家电 7%",
+      "transaction_rate": 0.0,
+      "transaction_note": "含在 9% 内",
+      "currency_hint": 1
+    },
+    "PH": {
+      "name": "菲律宾",
+      "currency": "PHP",
+      "commission_rate": 0.091,
+      "commission_note": "区间 5.0%–9.1%（Marketplace / Mall），默认取上限",
+      "transaction_rate": 0.0224,
+      "transaction_note": "2.24% 含增值税",
+      "currency_hint": 1
+    },
+    "SG": {
+      "name": "新加坡",
+      "currency": "SGD",
+      "commission_rate": 0.0981,
+      "commission_note": "区间 5.45%–9.81%（标准 / BXP / Non-BXP），默认取上限",
+      "transaction_rate": 0.0327,
+      "transaction_note": "3.27% 含 GST",
+      "currency_hint": 1
+    },
+    "MY": {
+      "name": "马来西亚",
+      "currency": "MYR",
+      "commission_rate": 0.2106,
+      "commission_note": "区间 0%–21.06%（Mall / 非 Mall / BXP 差异极大），默认取上限，必须按类目核对后覆盖",
+      "transaction_rate": 0.0378,
+      "transaction_note": "3.78%",
+      "currency_hint": 1
+    },
+    "TH": {
+      "name": "泰国",
+      "currency": "THB",
+      "commission_rate": 0.1177,
+      "commission_note": "非 Mall 6.42%–11.77%；Mall 5.35%–11.77%，默认取上限",
+      "transaction_rate": 0.0321,
+      "transaction_note": "3.21% 含税",
+      "currency_hint": 1
+    },
+    "VN": {
+      "name": "越南",
+      "currency": "VND",
+      "commission_rate": 0.14,
+      "commission_note": "非 Mall 默认 14%，Mall 16%；类目跨度 1.5%–19.8%",
+      "transaction_rate": 0.06,
+      "transaction_note": "6.0%",
+      "currency_hint": 1
+    }
+  },
+  "defaults": {
+    "domestic_ship_cny": 5.0,
+    "other_rate": 0.005,
+    "other_note": "第三方收款（约 0.3%）+ 付款服务费（约 0.2% 封顶）的经验合计，可按自己的收款方式改",
+    "return_loss_rate": 0.02,
+    "return_loss_note": "退货损耗经验值 2%",
+    "target_profit_rate": 0.2,
+    "creator_rate": 0.0,
+    "creator_note": "达人佣金由卖家自设，1%–50%（美国平均约 13%），走达人带货时再填"
+  }
+}
