@@ -4,6 +4,8 @@
 
 > 本仓库基于 [southernspark-nfxh/aliexpress-auto-listing-skill](https://github.com/southernspark-nfxh/aliexpress-auto-listing-skill)（AGPL-3.0）改造为 **TikTok Shop 跨境店** 版本：重写了全部 Skill 规则与字段、替换了定价模型、新增了离线校验与定价脚本。来源与逐项改动见 [NOTICE.md](NOTICE.md)、[docs/changes-from-aliexpress.md](docs/changes-from-aliexpress.md)。
 
+🔗 **在线演示**：<https://xzc-dev.github.io/tiktok-shop-listing-skill/> —— 工作流（12 个 Skill 可点开看规则）、定价计算器、上架前 QA 校验，纯前端、不用登录，演示数据。
+
 ---
 
 ## 为什么做这件事
@@ -144,6 +146,7 @@ tiktok-shop-listing-skill/
 ├── NOTICE.md                # 来源与改动声明
 ├── config/markets.json      # 各市场佣金/手续费预设
 ├── docs/
+│   ├── index.html           # 在线演示页（GitHub Pages）
 │   ├── tiktok-shop-listing-rules.md
 │   ├── changes-from-aliexpress.md
 │   └── verification-log.md
